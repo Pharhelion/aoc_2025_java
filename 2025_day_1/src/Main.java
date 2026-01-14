@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
 
-        SafeLock safe = new SafeLock();
+        SafeLockNoLoop safe = new SafeLockNoLoop();
         File dialRotationsTextFile = new File("input/dial_rotations.txt");
 
         try (Scanner myReader = new Scanner(dialRotationsTextFile)) {
@@ -21,6 +21,5 @@ public class Main {
         System.out.printf("Number of changes: %d\n", safe.numberOfChanges);
         System.out.printf("The number of times the dial STOPPED at zero: %d\n", safe.stoppedAtZeroCounter);
         System.out.printf("The number of times the dial PASSED from zero: %d\n", safe.passedToZeroCounter);
-
     }
 }
